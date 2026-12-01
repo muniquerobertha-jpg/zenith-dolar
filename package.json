@@ -1,0 +1,17 @@
+{
+  "name": "zenith-dolar",
+  "version": "1.0.0",
+  "description": "ZENITH DÓLAR — conversão, cotação PTAX, histórico e simulações do dólar (USD/BRL).",
+  "type": "module",
+  "private": true,
+  "license": "UNLICENSED",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server/index.js",
+    "dev": "node --disable-warning=ExperimentalWarning --watch server/index.js",
+    "dev:demo": "node --disable-warning=ExperimentalWarning scripts/dev-demo.js",
+    "test": "node --disable-warning=ExperimentalWarning --test \"tests/**/*.test.js\"",
+    "test:coverage": "node --disable-warning=ExperimentalWarning --experimental-test-coverage --test \"tests/**/*.test.js\"",
+    "check": "node scripts/check-syntax.js"
+  }
+}

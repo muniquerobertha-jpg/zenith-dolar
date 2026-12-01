@@ -1,0 +1,25 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "node",
+      "request": "launch",
+      "name": "ZENITH DÓLAR (servidor)",
+      "program": "${workspaceFolder}/server/index.js",
+      "runtimeArgs": ["--disable-warning=ExperimentalWarning"]
+    },
+    {
+      "type": "node",
+      "request": "launch",
+      "name": "ZENITH DÓLAR (modo demonstração, sem internet)",
+      "program": "${workspaceFolder}/scripts/dev-demo.js",
+      "runtimeArgs": ["--disable-warning=ExperimentalWarning"]
+    },
+    {
+      "type": "node",
+      "request": "launch",
+      "name": "Rodar testes",
+      "runtimeArgs": ["--disable-warning=ExperimentalWarning", "--test", "tests/**/*.test.js"]
+    }
+  ]
+}

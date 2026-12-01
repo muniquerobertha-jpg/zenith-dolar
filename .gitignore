@@ -1,0 +1,25 @@
+# Dependências e builds
+node_modules/
+coverage/
+dist/
+
+# Banco de dados local (gerado automaticamente)
+data/*.db
+data/*.db-*
+!data/.gitkeep
+
+# Variáveis de ambiente e segredos — NUNCA versionar
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Sistema e editores
+.DS_Store
+Thumbs.db
+*.log
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/settings.json
