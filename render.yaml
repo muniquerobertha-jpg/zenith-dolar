@@ -1,0 +1,14 @@
+# Blueprint para o Render (https://render.com) — hospedagem com disco para o SQLite.
+services:
+  - type: web
+    name: zenith-dolar
+    runtime: docker
+    plan: starter
+    healthCheckPath: /api/health
+    envVars:
+      - key: DATABASE_PATH
+        value: /app/data/zenith.db
+    disk:
+      name: zenith-data
+      mountPath: /app/data
+      sizeGB: 1
