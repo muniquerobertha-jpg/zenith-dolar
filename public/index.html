@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>ZENITH DÓLAR — cotação, conversor e simulações</title>
+  <meta name="description" content="Acompanhe a PTAX do Banco Central, converta dólar e real, veja o histórico e simule compras e viagens internacionais.">
+  <meta name="theme-color" content="#070B16">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="stylesheet" href="/css/styles.css">
+  <script type="module" src="/js/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Pular para o conteúdo</a>
+  <div class="shell">
+    <aside class="sidebar" aria-label="Navegação principal">
+      <a class="brand" href="#/painel" aria-label="ZENITH DÓLAR — início">
+        <img src="/assets/logo.svg" alt="" width="36" height="36">
+        <span class="brand-text"><strong>ZENITH</strong><span>DÓLAR</span></span>
+      </a>
+      <nav class="nav" id="nav"></nav>
+      <div class="sidebar-foot">
+        <button class="btn-ghost theme-toggle" id="themeToggle" type="button" aria-label="Alternar tema claro/escuro">
+          <span class="theme-icon" aria-hidden="true"></span><span class="theme-label">Tema</span>
+        </button>
+        <p class="tiny muted">Fonte oficial: Banco Central do Brasil (PTAX).</p>
+      </div>
+    </aside>
+
+    <div class="content">
+      <header class="topbar">
+        <a class="brand brand-mobile" href="#/painel" aria-label="ZENITH DÓLAR — início">
+          <img src="/assets/logo.svg" alt="" width="30" height="30">
+          <span class="brand-text"><strong>ZENITH</strong><span>DÓLAR</span></span>
+        </a>
+        <div class="topbar-title">
+          <h1 id="pageTitle">Painel</h1>
+          <p id="pageSubtitle" class="muted"></p>
+        </div>
+        <div class="ticker" id="ticker" aria-live="polite"></div>
+        <button class="icon-btn theme-toggle-mobile" id="themeToggleMobile" type="button" aria-label="Alternar tema claro/escuro"></button>
+      </header>
+      <div id="banner" class="banner" hidden></div>
+      <main id="main" class="main" tabindex="-1"></main>
+      <footer class="footer tiny muted">
+        ZENITH DÓLAR · Valores estimados para fins de planejamento. Confirme sempre as condições com sua instituição financeira.
+      </footer>
+    </div>
+  </div>
+  <nav class="bottom-nav" id="bottomNav" aria-label="Navegação"></nav>
+  <div class="toasts" id="toasts" aria-live="assertive"></div>
+</body>
+</html>
